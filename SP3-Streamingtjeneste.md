@@ -1,6 +1,6 @@
 # SP3 – En streamingtjeneste
 
-*DAT 1. semester*
+
 
 ## 1. Opgaven
 
